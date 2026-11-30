@@ -18,7 +18,7 @@ Then, from the project root:
 .venv/bin/python psychosocial.py   # part 3
 ```
 
-Each script prints its results in the terminal and saves them in `results/`.
+Each script prints its results in the terminal and saves its charts in `results/`.
 
 ### Data
 
@@ -27,22 +27,20 @@ The data is not versioned (several GB). Put the PISA 2022 student questionnaire 
 - `CY08MSP_STU_QQQ.SAS7BDAT`: student answers (~4 GB)
 - `CY08MSP_STU_QQQ.FORMAT.SAS`: value labels (country names, ...)
 
-On the first run, only the needed columns are extracted into `data/pisa2022_subset.csv`. This step takes a few minutes. Later runs read this CSV directly and are much faster. If a new variable is added to the code, the cache is rebuilt automatically.
+On the first run, only the needed columns are extracted into `data/pisa2022_subset.csv`. This step takes a few minutes. Later runs read this CSV directly and are much faster. If a new variable is added to the code, delete this CSV so it is created again.
 
 ## Project layout
 
 ```
 .
-├── project.py          # data loading/cleaning, chart style, parts 1 and 2
+├── project.py          # data loading/cleaning, parts 1 and 2
 ├── psychosocial.py     # part 3 (reuses the helpers of project.py)
 ├── data/               # PISA data (not versioned)
 └── results/
-    ├── part1_time/          # charts 1–2, part1_results.txt, time_by_country.csv
-    ├── part2_psychology/    # charts 3–6, part2_results.txt, psych_correlations.csv
-    └── part3_psychosocial/  # charts 7–12, part3_results.txt, country_correlations.csv
+    ├── part1_time/          # charts 1–2
+    ├── part2_psychology/    # charts 3–6
+    └── part3_psychosocial/  # charts 7–12
 ```
-
-Each results folder contains a `partX_results.txt` file that sums up the key figures of that part.
 
 ## Topics covered
 
@@ -60,7 +58,7 @@ Math anxiety, self-efficacy, perseverance, growth mindset, curiosity, stress res
 
 ### Part 3 – Psycho-social factors (`psychosocial.py`)
 - **3.a** How much does social background weigh on the score? Can self-confidence make up for a disadvantaged background?
-- **3.b** "Resilient" students: disadvantaged but in the top 25% of their country. What sets them apart?
+- **3.b** "Resilient" students: social background below the average of their country, but a score above it. What sets them apart?
 - **3.c** Girls vs boys: is the score gap explained by anxiety and self-confidence?
 - **3.d** School climate and life outside school: teacher support, discipline, paid work, grade repetition, immigrant background...
 - **3.e** Country by country: does self-confidence matter more than social background?
@@ -70,5 +68,6 @@ Math anxiety, self-efficacy, perseverance, growth mindset, curiosity, stress res
 
 - The math score is the mean of the 10 *plausible values* (`PV1MATH` to `PV10MATH`).
 - Country averages are weighted by the student weight (`W_FSTUWT`).
-- Correlations are computed within each country, then summarized. This avoids mixing up differences between countries with differences between students.
+- To compare students of the same country, each country's mean is removed before computing correlations and regressions. This avoids mixing up differences between countries with differences between students.
+- "Low" / "high" groups mean below / above the average of the student's country.
 - Variables missing for more than 50% of students are left out, since some scales only come from optional questionnaires.
