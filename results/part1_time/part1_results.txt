@@ -1,0 +1,37 @@
+Correlation with the math score, BETWEEN countries (one point per country):
+class_hours       0.19
+homework_hours   -0.52
+study_sessions   -0.50
+extra_lessons    -0.45
+
+=== Country level - score ~ total hours ===
+Formula : math_score ~ total_hours
+N       : 80
+R²      : 0.119  (share of the score differences explained)
+
+  total_hours      -13.271 points per h/week   95% CI [-21.422, -5.120]   p = 0.0018
+
+=== Country level - score ~ class + homework ===
+Formula : math_score ~ class_hours + homework_hours
+N       : 80
+R²      : 0.372  (share of the score differences explained)
+
+  class_hours      +32.062 points per h/week   95% CI [+14.343, +49.781]   p = 0.00056
+  homework_hours   -27.852 points per h/week   95% CI [-36.509, -19.194]   p = 1.1e-08
+
+Correlation with the math score, INSIDE each country (students):
+                                         label  median_r  pct_countries_positive  nb_countries
+extra_lessons         Takes extra math lessons     -0.09                   13.75            80
+homework_hours          Math homework (h/week)     -0.01                   47.50            80
+study_sessions  Personal study sessions / week      0.05                   65.00            80
+class_hours                Math class (h/week)      0.14                   81.25            80
+
+=== Student level (within country, standardized) ===
+Formula : score ~ class_hours + homework_hours + study_sessions + extra_lessons
+N       : 506704
+R²      : 0.019  (share of the score differences explained)
+
+  class_hours       +0.124 sd of score per +1 sd   95% CI [+0.121, +0.127]   p = 0
+  homework_hours    -0.010 sd of score per +1 sd   95% CI [-0.013, -0.008]   p = 4.1e-13
+  study_sessions    +0.025 sd of score per +1 sd   95% CI [+0.022, +0.027]   p = 2.4e-67
+  extra_lessons     -0.064 sd of score per +1 sd   95% CI [-0.067, -0.061]   p = 0

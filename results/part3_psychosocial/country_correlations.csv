@@ -1,0 +1,74 @@
+CNT,ESCS,MATHEFF,ANXMAT,country
+ALB,0.219,0.357,-0.239,Albania
+ARE,0.258,0.402,-0.232,United Arab Emirates
+ARG,0.453,0.364,-0.233,Argentina
+AUS,0.397,0.58,-0.255,Australia
+AUT,0.438,0.513,-0.3,Austria
+BEL,0.476,0.424,-0.213,Belgium
+BGR,0.435,0.351,-0.129,Bulgaria
+BRA,0.413,0.32,-0.245,Brazil
+BRN,0.407,0.505,-0.099,Brunei Darussalam
+CAN,0.346,0.516,-0.306,Canada
+CHE,0.46,0.509,-0.279,Switzerland
+CHL,0.465,0.373,-0.259,Chile
+COL,0.455,0.357,-0.163,Colombia
+CZE,0.514,0.536,-0.333,Czech Republic
+DEU,0.451,0.521,-0.337,Germany
+DNK,0.405,0.522,-0.43,Denmark
+DOM,0.354,0.156,-0.144,Dominican Republic
+ESP,0.38,0.446,-0.274,Spain
+EST,0.371,0.53,-0.383,Estonia
+FIN,0.396,0.494,-0.338,Finland
+FRA,0.515,0.547,-0.298,France
+GBR,0.376,0.553,-0.291,United Kingdom
+GEO,0.309,0.438,-0.263,Georgia
+GRC,0.359,0.495,-0.317,Greece
+GTM,0.378,0.181,-0.195,Guatemala
+HKG,0.251,0.433,-0.277,Hong Kong (China)
+HRV,0.378,0.493,-0.224,Croatia
+HUN,0.499,0.547,-0.366,Hungary
+IRL,0.375,0.561,-0.27,Ireland
+ISL,0.321,0.474,-0.292,Iceland
+ITA,0.375,0.49,-0.236,Italy
+JAM,0.271,0.229,-0.112,Jamaica
+JOR,0.26,0.268,-0.221,Jordan
+JPN,0.37,0.544,-0.144,Japan
+KHM,0.119,0.109,-0.14,Cambodia
+KOR,0.384,0.591,-0.205,Korea
+KSV,0.269,0.324,-0.244,Kosovo
+LTU,0.413,0.47,-0.282,Lithuania
+LVA,0.369,0.492,-0.353,Latvia
+MAC,0.232,0.521,-0.29,Macao (China)
+MAR,0.288,0.313,-0.156,Morocco
+MDA,0.407,0.442,-0.319,Republic of Moldova
+MEX,0.35,0.317,-0.189,Mexico
+MKD,0.388,0.309,-0.185,North Macedonia
+MLT,0.319,0.532,-0.298,Malta
+MNE,0.328,0.337,-0.255,Montenegro
+MNG,0.451,0.361,-0.221,Mongolia
+MYS,0.442,0.435,-0.123,Malaysia
+NLD,0.403,0.435,-0.148,Netherlands
+NOR,0.328,0.497,-0.363,Norway
+NZL,0.412,0.591,-0.253,New Zealand
+PAN,0.456,0.265,-0.102,Panama
+PER,0.456,0.318,-0.216,Peru
+POL,0.409,0.45,-0.25,Poland
+PRT,0.429,0.478,-0.278,Portugal
+PRY,0.352,0.201,-0.209,Paraguay
+PSE,0.265,0.3,-0.204,Palestinian Authority
+QAT,0.379,0.408,-0.241,Qatar
+QAZ,0.244,0.323,-0.187,Baku (Azerbaijan)
+QUR,0.408,0.445,-0.212,Ukrainian regions (18 of 27)
+ROU,0.515,0.351,-0.204,Romania
+SAU,0.288,0.315,-0.219,Saudi Arabia
+SGP,0.437,0.546,-0.31,Singapore
+SRB,0.36,0.44,-0.203,Serbia
+SVK,0.514,0.442,-0.26,Slovak Republic
+SVN,0.398,0.393,-0.2,Slovenia
+SWE,0.401,0.543,-0.375,Sweden
+TAP,0.4,0.563,-0.213,Chinese Taipei
+TUR,0.372,0.407,-0.137,TÃ¼rkiye
+URY,0.453,0.359,-0.261,Uruguay
+USA,0.396,0.471,-0.282,United States
+UZB,0.159,0.243,-0.206,Uzbekistan
+VNM,0.381,0.345,-0.172,Viet Nam
